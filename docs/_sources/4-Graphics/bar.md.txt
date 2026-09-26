@@ -2,6 +2,10 @@
 
 ## 素材
 
+- [movies_weekend_gross.csv](data/movies_weekend_gross.csv)（电影周末票房）
+- [life_expectancy_americas_2007.csv](data/life_expectancy_americas_2007.csv)（2007 年美洲各国预期寿命）
+
+下载后放在 Notebook 所在的文件夹中。
 
 
 

@@ -2,14 +2,14 @@
 <html lang="zh" data-accent-color="violet" data-content_root="../">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>散点图 - data visulization 0.3 文档</title><link rel="index" title="索引" href="../genindex.html" /><link rel="search" title="搜索" href="../search.html" /><link rel="next" title="常见数据类型" href="../5-Data/data-type.html" /><link rel="prev" title="西纳图" href="sina.html" /><script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>散点图 - data visulization 0.9 文档</title><link rel="index" title="索引" href="../genindex.html" /><link rel="search" title="搜索" href="../search.html" /><link rel="next" title="相关性分析" href="CA.html" /><link rel="prev" title="西纳图" href="../4-Graphics/sina.html" /><script>
     function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
     setColorMode(localStorage._theme||"auto");
   </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=397bb51e" />
     <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=d48c410d" />
     <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
     <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
-    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=04ad0e1e" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=da11c119" />
     <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
@@ -22,7 +22,14 @@
     <meta property="og:type" content="website"/><meta property="og:title" content="散点图"/>
 <meta name="twitter:card" content="summary"/>
   </head>
-<body><div class="sy-head">
+<body><div class="announcement">
+    <div class="announcement-inner">
+      <p>这是 2025 年的课程归档，内容不再更新。最新课程请访问 <a href="/">dv.gaozhijun.me</a></p>
+      <button class="announcement-close" aria-label="Close announcement">
+        <i class="i-lucide close"></i>
+      </button>
+    </div>
+  </div><div class="sy-head">
   <div class="sy-head-blur"></div>
   <div class="sy-head-inner sy-container mx-auto">
     <a class="sy-head-brand" href="../index.html">
@@ -35,7 +42,14 @@
       <div class="sy-head-extra flex items-center print:hidden"><form class="searchbox flex items-center" action="../search.html" method="get">
   <input type="text" name="q" placeholder="搜索" />
   <kbd>/</kbd>
-</form><div class="sy-head-socials"></div></div>
+</form><div class="nav-versions">
+    <button type="button" aria-label="版本">
+      <span class="md:hidden">版本</span>
+      <span class="hidden md:inline">2025</span>
+      <i class="i-lucide chevron-down"></i>
+    </button>
+    <div class="nav-versions-choices"><ul><li><a href="/">最新课程</a></li><li><a href="/2025/">2025</a></li></ul></div>
+  </div><div class="sy-head-socials"></div></div>
     </div>
     <div class="sy-head-actions flex items-center shrink-0 print:hidden"><button class="js-theme theme-switch flex items-center"
 data-aria-auto="切换到亮色模式"
@@ -68,16 +82,26 @@ data-aria-dark="切换到自动模式">
 <li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/vs_code.html">Visual Studio Code</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/pandas.html">Pandas 入门</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/seaborn.html">Seaborn 入门</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/scilearn.html">Scikit-learn</a></li>
 </ul>
-<p class="caption" role="heading" aria-level="3"><span class="caption-text">各类可视图的绘制</span></p>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">描述性分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/bar.html">条形图绘制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/histogram.html">直方图与核密度图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/boxplot.html">箱线图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/violin.html">小提琴图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/stripplot.html">条带图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/sina.html">西纳图</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">探索性分析</span></p>
 <ul class="current">
-<li class="toctree-l1"><a class="reference internal" href="bar.html">条形图绘制</a></li>
-<li class="toctree-l1"><a class="reference internal" href="histogram.html">直方图与核密度图</a></li>
-<li class="toctree-l1"><a class="reference internal" href="boxplot.html">箱线图</a></li>
-<li class="toctree-l1"><a class="reference internal" href="violin.html">小提琴图</a></li>
-<li class="toctree-l1"><a class="reference internal" href="stripplot.html">条带图</a></li>
-<li class="toctree-l1"><a class="reference internal" href="sina.html">西纳图</a></li>
 <li class="toctree-l1 current"><a class="current reference internal" href="#">散点图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="CA.html">相关性分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="casual-chick.html">因果分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="PCA.html">主成分分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="FA.html">因子分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="exercise.html">数据可视化练习1：描述与相关</a></li>
+<li class="toctree-l1"><a class="reference internal" href="casual.html">数据可视化练习：因果分析</a></li>
 </ul>
 <p class="caption" role="heading" aria-level="3"><span class="caption-text">数据类型与分析</span></p>
 <ul>
@@ -85,9 +109,21 @@ data-aria-dark="切换到自动模式">
 <li class="toctree-l1"><a class="reference internal" href="../5-Data/data-analysis.html">常见分析方法</a></li>
 <li class="toctree-l1"><a class="reference internal" href="../5-Data/descriptive.html">描述性统计常见指标</a></li>
 </ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">社会网络分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../7-network/network.html">社会网络分析及其可视化</a></li>
+</ul>
 <p class="caption" role="heading" aria-level="3"><span class="caption-text">数据叙事</span></p>
 <ul>
 <li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/stories.html">故事类型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/tech-rhetoric.html">技术修辞</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/human-information-processing.html">人的信息处理模型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../8-casestudy/shapes.html">请评价下方科学图标的使用</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">课程项目与期末论文</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../project/project-req.html">课程小组项目</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../project/termpaper.html">期末论文</a></li>
 </ul>
 
         </div>
@@ -120,6 +156,7 @@ data-aria-dark="切换到自动模式">
 <li><a class="reference internal" href="#id14">&#24635;&#32467;</a></li>
 </ul>
 </li>
+<li><a class="reference internal" href="#correlogram">&#30456;&#20851;&#30697;&#38453;&#28909;&#22270; &#65288;correlogram&#65289;</a></li>
 </ul>
 </li>
 <li><a class="reference internal" href="#id15">&#25311;&#21512;&#20989;&#25968;</a><ul>
@@ -280,6 +317,8 @@ data-aria-dark="切换到自动模式">
 </tbody>
 </table>
 </div>
+<p>不同r值的数据分布示例：</p>
+<p><img alt="r" src="../_images/r.png" /></p>
 </section>
 <section id="id10">
 <h3>绘制残差图<a class="headerlink" href="#id10" title="Link to this heading">¶</a></h3>
@@ -335,9 +374,45 @@ data-aria-dark="切换到自动模式">
 </ul>
 </section>
 </section>
+<section id="correlogram">
+<h3>相关矩阵热图 （correlogram）<a class="headerlink" href="#correlogram" title="Link to this heading">¶</a></h3>
+<div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="kn">import</span><span class="w"> </span><span class="nn">pandas</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">pd</span>
+</span><span data-line="2"><span class="kn">import</span><span class="w"> </span><span class="nn">seaborn</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">sns</span>
+</span><span data-line="3"><span class="kn">import</span><span class="w"> </span><span class="nn">matplotlib.pyplot</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">plt</span>
+</span><span data-line="4"><span class="kn">import</span><span class="w"> </span><span class="nn">numpy</span><span class="w"> </span><span class="k">as</span><span class="w"> </span><span class="nn">np</span>
+</span><span data-line="5">
+</span><span data-line="6"><span class="c1"># 读取数据</span>
+</span><span data-line="7"><span class="n">df</span> <span class="o">=</span> <span class="n">pd</span><span class="o">.</span><span class="n">read_csv</span><span class="p">(</span><span class="s2">&quot;Advertising.csv&quot;</span><span class="p">,</span> <span class="n">index_col</span><span class="o">=</span><span class="mi">0</span><span class="p">)</span>
+</span><span data-line="8">
+</span><span data-line="9"><span class="c1"># 计算相关矩阵</span>
+</span><span data-line="10"><span class="n">corr</span> <span class="o">=</span> <span class="n">df</span><span class="o">.</span><span class="n">corr</span><span class="p">()</span>
+</span><span data-line="11">
+</span><span data-line="12"><span class="c1"># 创建下三角掩码(</span>
+</span><span data-line="13"><span class="c1"># 避免信息冗余</span>
+</span><span data-line="14"><span class="n">mask</span> <span class="o">=</span> <span class="n">np</span><span class="o">.</span><span class="n">triu</span><span class="p">(</span><span class="n">np</span><span class="o">.</span><span class="n">ones_like</span><span class="p">(</span><span class="n">corr</span><span class="p">,</span> <span class="n">dtype</span><span class="o">=</span><span class="nb">bool</span><span class="p">))</span>
+</span><span data-line="15">
+</span><span data-line="16"><span class="c1"># 绘制热图</span>
+</span><span data-line="17"><span class="n">sns</span><span class="o">.</span><span class="n">set_theme</span><span class="p">(</span><span class="n">style</span><span class="o">=</span><span class="s2">&quot;white&quot;</span><span class="p">)</span>
+</span><span data-line="18"><span class="n">plt</span><span class="o">.</span><span class="n">figure</span><span class="p">(</span><span class="n">figsize</span><span class="o">=</span><span class="p">(</span><span class="mi">6</span><span class="p">,</span> <span class="mi">5</span><span class="p">))</span>
+</span><span data-line="19"><span class="n">ax</span> <span class="o">=</span> <span class="n">sns</span><span class="o">.</span><span class="n">heatmap</span><span class="p">(</span>
+</span><span data-line="20">    <span class="n">corr</span><span class="p">,</span> <span class="n">mask</span><span class="o">=</span><span class="n">mask</span><span class="p">,</span> <span class="n">cmap</span><span class="o">=</span><span class="s2">&quot;vlag&quot;</span><span class="p">,</span> <span class="n">center</span><span class="o">=</span><span class="mi">0</span><span class="p">,</span> <span class="n">annot</span><span class="o">=</span><span class="kc">True</span><span class="p">,</span>
+</span><span data-line="21">    <span class="n">cbar_kws</span><span class="o">=</span><span class="p">{</span><span class="s2">&quot;shrink&quot;</span><span class="p">:</span> <span class="mf">0.8</span><span class="p">,</span> <span class="s2">&quot;label&quot;</span><span class="p">:</span> <span class="s2">&quot;correlation&quot;</span><span class="p">}</span>
+</span><span data-line="22"><span class="p">)</span>
+</span><span data-line="23">
+</span><span data-line="24"><span class="c1"># 设置标题</span>
+</span><span data-line="25"><span class="n">plt</span><span class="o">.</span><span class="n">title</span><span class="p">(</span><span class="s2">&quot;Correlation Matrix of Advertising Data&quot;</span><span class="p">,</span> <span class="n">fontsize</span><span class="o">=</span><span class="mi">13</span><span class="p">,</span> <span class="n">pad</span><span class="o">=</span><span class="mi">10</span><span class="p">)</span>
+</span><span data-line="26"><span class="n">plt</span><span class="o">.</span><span class="n">show</span><span class="p">()</span>
+</span></pre></div>
+</div>
+<p><img alt="corr-heatmap" src="../_images/corr-heatmap.png" /></p>
+</section>
 </section>
 <section id="id15">
 <h2>拟合函数<a class="headerlink" href="#id15" title="Link to this heading">¶</a></h2>
+<p>这一步需要用到scikit-learn这个开源机器学习库。</p>
+<blockquote>
+<div><p>pip install scikit-learn</p>
+</div></blockquote>
 <section id="sklearn">
 <h3>使用sklearn<a class="headerlink" href="#sklearn" title="Link to this heading">¶</a></h3>
 <div class="highlight-python notranslate"><div class="highlight"><pre><span></span><span data-line="1"><span class="kn">from</span><span class="w"> </span><span class="nn">sklearn.linear_model</span><span class="w"> </span><span class="kn">import</span> <span class="n">LinearRegression</span>
@@ -390,16 +465,16 @@ data-aria-dark="切换到自动模式">
   </svg>
   <span>回到顶部</span>
 </button><div class="navigation flex print:hidden"><div class="navigation-prev">
-    <a href="sina.html">
+    <a href="../4-Graphics/sina.html">
       <i class="i-lucide chevron-left"></i>
       <div class="page-info">
         <span>上一章</span><div class="title">西纳图</div></div>
     </a>
   </div><div class="navigation-next">
-    <a href="../5-Data/data-type.html">
+    <a href="CA.html">
       <div class="page-info">
         <span>下一章</span>
-        <div class="title">常见数据类型</div>
+        <div class="title">相关性分析</div>
       </div>
       <i class="i-lucide chevron-right"></i>
     </a>
@@ -424,7 +499,7 @@ data-aria-dark="切换到自动模式">
     </div>
   </div>
 </footer>
-      <script src="../_static/documentation_options.js?v=c16fcb61"></script>
+      <script src="../_static/documentation_options.js?v=717cf61d"></script>
       <script src="../_static/doctools.js?v=9a2dae69"></script>
       <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
       <script src="../_static/clipboard.min.js?v=a7894cd8"></script>

@@ -1,0 +1,281 @@
+<!DOCTYPE html>
+<html lang="zh" data-accent-color="violet" data-content_root="../">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"><title>期末论文 - data visulization 0.9 文档</title><link rel="index" title="索引" href="../genindex.html" /><link rel="search" title="搜索" href="../search.html" /><link rel="prev" title="课程小组项目" href="project-req.html" /><script>
+    function setColorMode(t){let e=document.documentElement;e.setAttribute("data-color-mode",t);let a=window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches,s=t;"auto"===t&&(s=a?"dark":"light"),"light"===s?(e.classList.remove("dark"),e.classList.add("light")):(e.classList.remove("light"),e.classList.add("dark"))}
+    setColorMode(localStorage._theme||"auto");
+  </script><link rel="stylesheet" type="text/css" href="../_static/pygments.css?v=397bb51e" />
+    <link rel="stylesheet" type="text/css" href="../_static/shibuya.css?v=d48c410d" />
+    <link rel="stylesheet" type="text/css" href="../_static/copybutton.css?v=76b2166b" />
+    <link media="print" rel="stylesheet" type="text/css" href="../_static/print.css?v=20ff2c19" />
+    <link rel="stylesheet" type="text/css" href="../_static/css/custom.css?v=da11c119" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root {
+  --sy-f-text: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
+  --sy-f-heading: "Inter", var(--sy-f-sys), var(--sy-f-cjk), sans-serif;
+}
+</style>
+    <meta property="og:type" content="website"/><meta property="og:title" content="期末论文"/>
+<meta name="twitter:card" content="summary"/>
+  </head>
+<body><div class="announcement">
+    <div class="announcement-inner">
+      <p>这是 2025 年的课程归档，内容不再更新。最新课程请访问 <a href="/">dv.gaozhijun.me</a></p>
+      <button class="announcement-close" aria-label="Close announcement">
+        <i class="i-lucide close"></i>
+      </button>
+    </div>
+  </div><div class="sy-head">
+  <div class="sy-head-blur"></div>
+  <div class="sy-head-inner sy-container mx-auto">
+    <a class="sy-head-brand" href="../index.html">
+      
+      
+      <strong>data visulization</strong>
+    </a>
+    <div class="sy-head-nav" id="head-nav">
+      <nav class="sy-head-links"></nav>
+      <div class="sy-head-extra flex items-center print:hidden"><form class="searchbox flex items-center" action="../search.html" method="get">
+  <input type="text" name="q" placeholder="搜索" />
+  <kbd>/</kbd>
+</form><div class="nav-versions">
+    <button type="button" aria-label="版本">
+      <span class="md:hidden">版本</span>
+      <span class="hidden md:inline">2025</span>
+      <i class="i-lucide chevron-down"></i>
+    </button>
+    <div class="nav-versions-choices"><ul><li><a href="/">最新课程</a></li><li><a href="/2025/">2025</a></li></ul></div>
+  </div><div class="sy-head-socials"></div></div>
+    </div>
+    <div class="sy-head-actions flex items-center shrink-0 print:hidden"><button class="js-theme theme-switch flex items-center"
+data-aria-auto="切换到亮色模式"
+data-aria-light="切换到暗色模式"
+data-aria-dark="切换到自动模式">
+<i class="i-lucide theme-icon"></i>
+</button><button class="md:hidden flex items-center js-menu" aria-label="Menu" type="button" aria-controls="head-nav" aria-expanded="false">
+        <div class="hamburger">
+          <span class="hamburger_1"></span>
+          <span class="hamburger_2 -translate-x-2"></span>
+          <span class="hamburger_3 -translate-x-1"></span>
+        </div>
+      </button>
+    </div>
+  </div>
+</div>
+<div class="sy-page sy-container flex mx-auto">
+  <aside id="lside" class="sy-lside md:w-72 md:shrink-0 print:hidden">
+    <div class="sy-lside-inner md:sticky">
+      <div class="sy-scrollbar p-6">
+        <div class="globaltoc" data-expand-depth="0"><p class="caption" role="heading" aria-level="3"><span class="caption-text">课程内容</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../1-Intro/intro.html">课程大纲</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../1-Intro/resources.html">课程资源</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">工具链</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/python.html">Python 入门</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/jupyter.html">Jupyter</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/vs_code.html">Visual Studio Code</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/pandas.html">Pandas 入门</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/seaborn.html">Seaborn 入门</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../3-ToolChain/scilearn.html">Scikit-learn</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">描述性分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/bar.html">条形图绘制</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/histogram.html">直方图与核密度图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/boxplot.html">箱线图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/violin.html">小提琴图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/stripplot.html">条带图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4-Graphics/sina.html">西纳图</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">探索性分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/scatter.html">散点图</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/CA.html">相关性分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/casual-chick.html">因果分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/PCA.html">主成分分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/FA.html">因子分析</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/exercise.html">数据可视化练习1：描述与相关</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../4B-Graphics/casual.html">数据可视化练习：因果分析</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">数据类型与分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../5-Data/data-type.html">常见数据类型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../5-Data/data-analysis.html">常见分析方法</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../5-Data/descriptive.html">描述性统计常见指标</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">社会网络分析</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../7-network/network.html">社会网络分析及其可视化</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">数据叙事</span></p>
+<ul>
+<li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/stories.html">故事类型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/tech-rhetoric.html">技术修辞</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../6-Storytelling/human-information-processing.html">人的信息处理模型</a></li>
+<li class="toctree-l1"><a class="reference internal" href="../8-casestudy/shapes.html">请评价下方科学图标的使用</a></li>
+</ul>
+<p class="caption" role="heading" aria-level="3"><span class="caption-text">课程项目与期末论文</span></p>
+<ul class="current">
+<li class="toctree-l1"><a class="reference internal" href="project-req.html">课程小组项目</a></li>
+<li class="toctree-l1 current"><a class="current reference internal" href="#">期末论文</a></li>
+</ul>
+
+        </div>
+      </div>
+    </div>
+  </aside>
+  <div class="lside-overlay js-menu" role="button" aria-label="Close left sidebar" aria-controls="lside" aria-expanded="false"></div>
+  <aside id="rside" class="sy-rside pb-3 w-64 shrink-0 order-last">
+    <button class="rside-close js-menu xl:hidden" aria-label="Close Table of Contents" type="button" aria-controls="rside" aria-expanded="false">
+      <i class="i-lucide close"></i>
+    </button>
+    <div class="sy-scrollbar sy-rside-inner px-6 xl:top-16 xl:sticky xl:pl-0 pt-6 pb-4"><div class="localtoc"><h3>该页内容</h3><ul>
+<li><a class="reference internal" href="#id2">&#32508;&#36848;</a></li>
+<li><a class="reference internal" href="#id3">&#22270;&#34920;</a></li>
+<li><a class="reference internal" href="#id4">&#25945;&#31243;</a><ul>
+<li><a class="reference internal" href="#a">A: &#35838;&#31243;&#24037;&#20855;&#30340;&#28145;&#20837;</a></li>
+<li><a class="reference internal" href="#b">B: &#36873;&#25321;&#19968;&#20010;&#26032;&#24037;&#20855;</a></li>
+<li><a class="reference internal" href="#id5">&#26684;&#24335;&#35201;&#27714;</a></li>
+</ul>
+</li>
+</ul>
+</div><div id="ethical-ad-placement" data-ea-publisher="readthedocs"></div></div>
+  </aside>
+  <div class="rside-overlay js-menu" role="button" aria-label="Close Table of Contents" aria-controls="rside" aria-expanded="false"></div>
+  <main class="sy-main w-full max-sm:max-w-full print:pt-6">
+<div class="sy-breadcrumbs" role="navigation">
+  <div class="sy-breadcrumbs-inner flex items-center">
+    <div class="md:hidden mr-3">
+      <button class="js-menu" aria-label="Menu" type="button" aria-controls="lside" aria-expanded="false">
+        <i class="i-lucide menu"></i>
+      </button>
+    </div>
+    <ol class="flex-1" itemscope itemtype="https://schema.org/BreadcrumbList"><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <a itemprop="item" href="../index.html"><span itemprop="name">data visulization</span></a>
+        <span>/</span>
+        <meta itemprop="position" content="1" />
+      </li><li itemprop="itemListElement" itemscope itemtype="https://schema.org/ListItem">
+        <strong itemprop="name">期末论文</strong>
+        <meta itemprop="position" content="2" />
+      </li></ol>
+    <div class="xl:hidden ml-1">
+      <button class="js-menu" aria-label="Show table of contents" type="button" aria-controls="rside"
+        aria-expanded="false">
+        <i class="i-lucide outdent"></i>
+      </button>
+    </div>
+  </div>
+</div><div class="flex flex-col break-words justify-between">
+      <div class="min-w-0 max-w-6xl px-6 pb-6 pt-8 xl:px-12">
+        <article class="yue" role="main">
+          <section id="id1">
+<h1>期末论文<a class="headerlink" href="#id1" title="Link to this heading">¶</a></h1>
+<section id="id2">
+<h2>综述<a class="headerlink" href="#id2" title="Link to this heading">¶</a></h2>
+<p>可就本学期感兴趣的知识点进一步深入探索，然后撰写一份综述报告，例如：</p>
+<ol class="arabic simple">
+<li><p>图文阅读速度的差异</p></li>
+<li><p>读者的注意力分配机制</p></li>
+<li><p>读者的前注意力分配机制</p></li>
+<li><p>不同配色对于读者观感的影响</p></li>
+<li><p>人类对于差异感知的精度研究（色彩深浅表示的差异，回归线斜率表示的差异，条形图长短表示的差异等等）</p></li>
+</ol>
+<p>可自选感兴趣的内容，但需与数据可视化有关。</p>
+<blockquote>
+<div><p>可以使用ChatGPT DeepResearch, Google Gemini DeepResearch , Grok DeepSearch，或者SurveyX等工具作为辅助，但不可由AI自动生成，需有自己的见解。</p>
+</div></blockquote>
+</section>
+<section id="id3">
+<h2>图表<a class="headerlink" href="#id3" title="Link to this heading">¶</a></h2>
+<p>介绍一个复杂的图表，例如：<strong>Voronoi diagram</strong>（沃罗诺伊图）、<strong>Streamgraph</strong> （流图）、 <strong>Parallel Coordinates Plot</strong> （平行坐标图）等等。</p>
+<p>内容结构：</p>
+<ol class="arabic simple">
+<li><p>图表形状</p></li>
+<li><p>功能与用途</p></li>
+<li><p>能使用该图的场景和数据</p></li>
+<li><p>使用任意工具绘制出该图（需要展示完成过程）</p></li>
+</ol>
+</section>
+<section id="id4">
+<h2>教程<a class="headerlink" href="#id4" title="Link to this heading">¶</a></h2>
+<section id="a">
+<h3>A: 课程工具的深入<a class="headerlink" href="#a" title="Link to this heading">¶</a></h3>
+<p>可就课程上介绍的工具，进一步深挖，并撰写一份使用教程，例如：</p>
+<ol class="arabic simple">
+<li><p>使用提示词生成 Seaborn 可视化代码</p></li>
+<li><p>Pandas高级数据处理功能</p></li>
+</ol>
+</section>
+<section id="b">
+<h3>B: 选择一个新工具<a class="headerlink" href="#b" title="Link to this heading">¶</a></h3>
+<p>撰写一份本课程未涉及，但是与数据可视化有关的教程：</p>
+<ol class="arabic simple">
+<li><p>使用Vega通过文字描述可视化数据</p></li>
+<li><p>使用Apache Echarts 进行数据可视化</p></li>
+<li><p>使用 D3.js 绘制动态可视化网页</p></li>
+<li><p>使用Claude Code辅助数据可视化</p></li>
+</ol>
+</section>
+<section id="id5">
+<h3>格式要求<a class="headerlink" href="#id5" title="Link to this heading">¶</a></h3>
+<ul class="simple">
+<li><p>字数：3000字左右（6 页 A4纸篇幅）</p></li>
+<li><p>推荐使用Markdown撰写，LaTex或Word亦可</p></li>
+<li><p>需符合论文引用格式</p></li>
+</ul>
+</section>
+</section>
+</section>
+
+        </article><button class="back-to-top" type="button">
+  <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+    <path d="M13 20h-2V8l-5.5 5.5-1.42-1.42L12 4.16l7.92 7.92-1.42 1.42L13 8v12z"></path>
+  </svg>
+  <span>回到顶部</span>
+</button><div class="navigation flex print:hidden"><div class="navigation-prev">
+    <a href="project-req.html">
+      <i class="i-lucide chevron-left"></i>
+      <div class="page-info">
+        <span>上一章</span><div class="title">课程小组项目</div></div>
+    </a>
+  </div></div></div>
+    </div>
+  </main>
+</div>
+<footer class="sy-foot">
+  <div class="sy-foot-inner sy-container mx-auto">
+    <div class="sy-foot-reserved md:flex justify-between items-center">
+      <div class="sy-foot-copyright"><p>2025, Zhijun Gao</p>
+  
+  <p>
+    Made with
+    
+    <a href="https://www.sphinx-doc.org/">Sphinx</a> and
+    
+    <a href="https://shibuya.lepture.com">Shibuya theme</a>.
+  </p>
+</div>
+      <div class="sy-foot-socials"></div>
+    </div>
+  </div>
+</footer>
+      <script src="../_static/documentation_options.js?v=717cf61d"></script>
+      <script src="../_static/doctools.js?v=9a2dae69"></script>
+      <script src="../_static/sphinx_highlight.js?v=dc90522c"></script>
+      <script src="../_static/clipboard.min.js?v=a7894cd8"></script>
+      <script src="../_static/copybutton.js?v=f281be69"></script>
+      <script async="async" src="https://www.googletagmanager.com/gtag/js?id=G-YSF8MXKHBM"></script>
+      <script>
+window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', 'G-YSF8MXKHBM');
+</script>
+      <script src="../_static/shibuya.js?v=e730760c"></script></body>
+</html>

@@ -17,6 +17,7 @@
 3. [探索世界各地城市中的绿色树冠](https://senseable.mit.edu/treepedia)
 4. [Nature 150 年](https://www.nature.com/immersive/d42859-019-00121-0/index.html)
 5. [转运出城：美国如何安置无家可归者](https://www.theguardian.com/us-news/ng-interactive/2017/dec/20/bussed-out-america-moves-homeless-people-country-study)
+6. [实时可视化 RAG 记忆结构](https://github.com/CyberMagician/Project_Golem?tab=readme-ov-file)
 
 
 
@@ -63,7 +64,19 @@
 
 
 
+## 可视化描述语言
+
+1. [Vega Project](https://vega.github.io/vega/about/) (JSON描述可视化图表)
+
+
 ## 大模型辅助数据可视化
 
 - [microsoft](https://github.com/microsoft)[data-formulator](https://github.com/microsoft/data-formulator)
 - [Smart Excalidraw](https://smart-excalidraw.aizhi.site) (用自然语言，绘制专业图表)
+- [Next AI Drawio](https://next-ai-drawio.jiang.jp/en)
+- [Infographic](https://github.com/antvis/Infographic)：蚂蚁开源的信息图可视化引擎
+
+## 实验室
+
+1. [Visual Thinking Lab](https://visualthinking.psych.northwestern.edu)
+2. [DataLab](https://datalab.ucdavis.edu/location/)

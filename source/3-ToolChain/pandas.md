@@ -59,6 +59,8 @@ print(df)
 
 ## CSV 数据基本操作
 
+练习数据：[ielts_scores.csv](data/ielts_scores.csv)（下载后放在 Notebook 所在的文件夹中）
+
 ```python
 # 读取数据
 
